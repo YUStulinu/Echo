@@ -1,0 +1,11 @@
+{
+ "tracks": 7000,
+ "failed": 2,
+ "audio_hours": 58.23,
+ "hashes": 29511516,
+ "postings": 29511516,
+ "hashes_per_second": 140.8,
+ "fingerprint_seconds": 67.5,
+ "index_seconds": 3.4,
+ "threads": 16
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Echo — what is this song?</title>
+  </head>
+  <body>
+    <main>
+      <h1>Echo</h1>
+      <p class="sub">Play some music near your microphone. Echo listens for up to ten seconds and looks it up among <span id="count">…</span> tracks from the Free Music Archive.</p>
+      <button id="listen" type="button" aria-live="polite"><span class="ring"></span><span id="listen-label">Listen</span></button>
+      <div id="meter" aria-hidden="true"><div id="meter-bar"></div></div>
+      <p id="status" class="status" aria-live="polite"></p>
+      <section id="result" hidden></section>
+      <details>
+        <summary>Or identify a file</summary>
+        <input id="file" type="file" accept="audio/mpeg,audio/wav,.mp3,.wav" />
+      </details>
+      <p class="credit">Music: Free Music Archive (fma_small), each track under its artist's licence, mostly Creative Commons. Nothing you play leaves this computer: the server runs locally.</p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

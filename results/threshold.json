@@ -1,0 +1,19 @@
+{
+ "lengths": [
+  3,
+  5,
+  10
+ ],
+ "plain": {
+  "3": 11,
+  "5": 12,
+  "10": 13
+ },
+ "search": {
+  "3": 14,
+  "5": 15,
+  "10": 19
+ },
+ "fp_target": 0.01,
+ "source": "echo_eval.evaluate, calibration tracks (not indexed, not used for testing)"
+}
