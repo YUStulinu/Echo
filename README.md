@@ -237,3 +237,7 @@ CI runs all of it on Ubuntu, and the C++ also on Windows.
 * Method: Avery Wang, "An Industrial-Strength Audio Search Algorithm" (ISMIR 2003).
 * MP3 decoding: minimp3 by lieff (CC0), in `third_party/`.
 * Code: MIT.
+
+---
+
+[Commit history](https://github.com/YUStulinu/Echo/commits/main/) · [Contributors](https://github.com/YUStulinu/Echo/graphs/contributors)
